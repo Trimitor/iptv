@@ -65,3 +65,11 @@ https://cdn.ntv.ru/th_pravo/playlist.m3u8
 
 #EXTINF:-1 group-title="Основные" tvg-id="kinotv", Кино ТВ
 http://vod.tuva.ru/kinotv/index.m3u8
+#EXTINF:-1 group-title="Основные" tvg-id="rusroman", Русский роман
+http://vod.tuva.ru/rusroman/index.m3u8
+#EXTINF:-1 group-title="Основные" tvg-id="nauka", Наука 2.0
+http://vod.tuva.ru/nauka2/index.m3u8
+#EXTINF:-1 group-title="Основные" tvg-id="eurokino", Еврокино
+http://vod.tuva.ru/eurokino/index.m3u8
+#EXTINF:-1 group-title="Основные" tvg-id="myplanet", Моя Планета
+http://vod.tuva.ru/myplanet/index.m3u8
