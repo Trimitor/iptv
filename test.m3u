@@ -1,7 +1,8 @@
 #EXTM3U
-#EXTINF:-1,Первый канал
-https://zabava-htlive.cdn.ngenix.net/hls/CH_1TVSD/variant.m3u8 -H User-Agent: HlsWinkPlayer
-#EXTINF:-1,Россия 1
-https://zabava-htlive.cdn.ngenix.net/hls/CH_RUSSIA1/variant.m3u8 -H User-Agent: HlsWinkPlayer
-#EXTINF:-1,НТВ Стиль
-https://cdn.ntv.ru/th_style/tracks-v1a1/mono.m3u8
+#EXTINF:-1,Default
+http://192.168.254.104:8765/default.m3u8
+#EXTINF:-1,EXTVLCOPT
+#EXTVLCOPT:http-user-agent=Hyundai-Test
+http://192.168.254.104:8765/vlc.m3u8
+#EXTINF:-1,Inline User-Agent
+http://192.168.254.104:8765/inline.m3u8 -H User-Agent: Hyundai-Test
