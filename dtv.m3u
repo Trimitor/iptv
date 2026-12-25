@@ -64,12 +64,16 @@ https://cdn.ntv.ru/th_hit/playlist.m3u8
 https://cdn.ntv.ru/th_pravo/playlist.m3u8
 
 #EXTINF:-1 group-title="Основные" tvg-id="kinotv", Кино ТВ
-http://vod.tuva.ru/kinotv/index.m3u8
+http://tv.ttk.mx:9113
 #EXTINF:-1 group-title="Основные" tvg-id="rusroman", Русский роман
-http://vod.tuva.ru/rusroman/index.m3u8
-#EXTINF:-1 group-title="Основные" tvg-id="nauka", Наука 2.0
-http://vod.tuva.ru/nauka2/index.m3u8
-#EXTINF:-1 group-title="Основные" tvg-id="eurokino", Еврокино
-http://vod.tuva.ru/eurokino/index.m3u8
-#EXTINF:-1 group-title="Основные" tvg-id="myplanet", Моя Планета
-http://vod.tuva.ru/myplanet/index.m3u8
+http://tv.ttk.mx:9085
+#EXTINF:-1 group-title="Основные" tvg-id="nauka-20", Наука 2.0
+http://tv.ttk.mx:9041
+#EXTINF:-1 group-title="Основные" tvg-id="domkino", Дом кино
+http://tv.ttk.mx:9079
+#EXTINF:-1 group-title="Основные" tvg-id="domkino-premium", Дом кино Премиум
+http://tv.ttk.mx:9084
+#EXTINF:-1 group-title="Основные" tvg-id="tv1000-action", viju TV1000 Action
+http://edge02.cdn.omxx.net/live/ru/ru/unit/tv1000_action_hd/index.m3u8
+#EXTINF:-1 group-title="Основные" tvg-id="nashe-novoe-kino", Наше новое кино
+http://edge02.cdn.omxx.net/live/ru/ru/unit/kino_tv/index.m3u8
